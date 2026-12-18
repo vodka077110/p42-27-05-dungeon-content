@@ -9,6 +9,7 @@ public class Player
     public int Y { get; private set; }
     public int Health { get; private set; }
     public int Gold { get; private set; }
+    public int Kills { get; private set; }      // сколько монстров убил игрок
     public Item Weapon { get; private set; }    // оружие в руках; null — оружия нет
     public Inventory Bag { get; }               // сумка с предметами
 
@@ -60,6 +61,12 @@ public class Player
     public void AddGold(int amount)
     {
         Gold += amount;
+    }
+
+    // Игрок убил монстра: счётчик убитых растёт на 1.
+    public void AddKill()
+    {
+        Kills++;
     }
 
     // Игрок платит amount золота. Если золота не хватает — возвращает false и ничего не списывает.

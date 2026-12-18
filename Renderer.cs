@@ -55,7 +55,8 @@ public static class Renderer
         return "HP " + player.Health + "/" + Player.MaxHealth +
                " | Атака " + player.Attack +
                " | Золото " + player.Gold +
-               " | Ход " + game.Turn;
+               " | Ход " + game.Turn +
+               " | Убито " + player.Kills;
     }
 
     // Содержимое сумки (команда i).

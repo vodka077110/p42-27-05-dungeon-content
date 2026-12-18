@@ -23,6 +23,7 @@ public static class Combat
         if (!monster.IsAlive)
         {
             player.AddGold(monster.Reward);
+            player.AddKill();
             return "Вы убили: " + monster.Name + ". Награда: " + monster.Reward + " зол.";
         }
 
